@@ -1,16 +1,60 @@
-# React + Vite
+# Jobify - Modern Job Portal Application 
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Jobify is a fully responsive and interactive job portal built using "React + Vite".  
+It supports both "IT and Non-IT jobs", featuring advanced job search, filters, login authentication, and a polished UI.
 
-Currently, two official plugins are available:
+ 
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features 
 
-## React Compiler
+### Job Search & Discovery 
+> Search jobs by title 
+> Filter by location 
+> Sort jobs (A–Z, Z–A, Newest) 
+> Debounced search for smooth performance 
+> Loading spinner during search 
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Job Listings 
+> IT & Non-IT jobs (Finance, HR, Education, Healthcare, Govt, Sales, etc.) 
+> Reusable JobCard component 
+> Trending job titles & skills 
 
-## Expanding the ESLint configuration
+### Home Page Highlights 
+> Featured company logos 
+> Popular job categories 
+> Trending skills 
+> Trending job titles 
+> Call-to-action sections 
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Authentication (Frontend) 
+> Login & Signup using LocalStorage 
+> Apply job only after login 
+> Redirect to Signup if not logged in 
+
+### UI & UX 
+> Fully responsive design 
+> Dark / Light theme toggle 
+> Modern card-based layout 
+> Mobile-friendly footer & navigation 
+
+
+## Tech Stack 
+> React.js 
+> Vite 
+> React Router 
+> JavaScript (ES6+) 
+> CSS3 (Responsive + Dark Mode) 
+> LocalStorage 
+> GitHub (Deployment)
+
+
+## Live Demo 
+https://github.com/shrutibachewal007/jobify 
+
+
+## How to Run Locally 
+
+```bash
+npm install
+npm run dev
+
