@@ -31,7 +31,7 @@ export default function UserProvider({ children }) {
 
   const logout = () => {
     setUser(null);
-    alert("👋 Logged out successfully!");
+    alert(" Logged out successfully!");
   };
 
   return (
