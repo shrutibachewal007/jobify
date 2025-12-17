@@ -15,17 +15,17 @@ export default function UserProvider({ children }) {
     const saved = JSON.parse(localStorage.getItem("jobifyUser"));
 
     if (!saved) {
-      alert("❌ No account found. Please sign up first.");
+      alert(" No account found. Please sign up first.");
       return false;
     }
 
     if (saved.email === email && saved.password === password) {
       setUser(saved);
-      alert(`👋 Welcome back, ${saved.fullname}!`);
+      alert(` Welcome back, ${saved.fullname}!`);
       return true;
     }
 
-    alert("❌ Incorrect email or password!");
+    alert(" Incorrect email or password!");
     return false;
   };
 
