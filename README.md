@@ -53,7 +53,6 @@ https://github.com/shrutibachewal007/jobify
 
 
 ## How to Run Locally 
-
 ```bash
 npm install
 npm run dev
